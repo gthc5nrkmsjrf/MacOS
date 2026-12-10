@@ -5,13 +5,13 @@
   <meta charset="utf-8">
   <link href="https://media.base44.com/images/public/6af71a91ca578f0b613da8fa/143c48565_logo.png/v1/fit/w_180,h_180/143c48565_logo.png" rel="icon" type="image/svg+xml">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <link href="/manifest.json" rel="manifest">
+  <link href="MacOS/manifest.json" rel="manifest">
   <title>
    Sequoia Desktop Experience (Copy)
   </title>
-  <script crossorigin="" src="/assets/index-BHPWptR2.js" type="module">
+  <script crossorigin="" src="/MacOS/assets/index-BHPWptR2.js" type="module">
   </script>
-  <link crossorigin="" href="/assets/index-82L4vHnA.css" rel="stylesheet">
+  <link crossorigin="" href="/MacOS/assets/index-82L4vHnA.css" rel="stylesheet">
   <script type="module">
    if (window.self === window.top) {
   let lastPath = "";
@@ -48,7 +48,7 @@
     const pageName = getPageNameFromPath(path) || "home";
     const appId = "6afc775ef027514c98a226db";
     if (!appId) return;
-    fetch(`/api/app-logs/${appId}/log-user-in-app/${pageName}`, {
+    fetch(`/MacOS/src/api/app-logs/${appId}/log-user-in-app/${pageName}`, {
       method: "POST",
     }).catch(() => {});
   }
