@@ -7,11 +7,11 @@ import pluginUnusedImports from "eslint-plugin-unused-imports";
 export default [
   {
     files: [
-      "src/components/**/*.{js,mjs,cjs,jsx}",
-      "src/pages/**/*.{js,mjs,cjs,jsx}",
-      "src/Layout.jsx",
+      "MacOS/src/components/**/*.{js,mjs,cjs,jsx}",
+      "MacOS/src/pages/**/*.{js,mjs,cjs,jsx}",
+      "MacOS/src/Layout.jsx",
     ],
-    ignores: ["src/lib/**/*", "src/components/ui/**/*"],
+    ignores: ["MacOS/src/lib/**/*", "MacOS/src/components/ui/**/*"],
     ...pluginJs.configs.recommended,
     ...pluginReact.configs.flat.recommended,
     languageOptions: {
